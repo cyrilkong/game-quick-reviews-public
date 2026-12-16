@@ -1,12 +1,12 @@
 # Game Quick Reviews — Privacy Policy
 
-Updated: 11 November 2026. The Wikidata and optional Google Search additions below apply from version 1.0.2; versions 1.0.0 and 1.0.1 use Steam and PCGamingWiki only.
+Updated: 16 December 2026. The Wikidata and optional Google Search additions below apply from version 1.0.2; versions 1.0.0 and 1.0.1 use Steam and PCGamingWiki only.
 
 Game Quick Reviews is a free, noncommercial browser extension by Cyril Kong. Contact: cyril.kong@gmail.com.
 
 ## What the extension does
 
-You enable the toolbar switch on a webpage and select a game title. The extension shows Steam game information, scores, controller capabilities, and one positive and one negative player review on that page. Disabling the switch stops selection lookups. Navigating to another page resets the switch.
+You enable the toolbar switch on a webpage and select a game title. The extension shows Steam game information, scores, controller capabilities, and one positive and one negative player review on that page. Starting in version 1.0.7, the switch stays on in the tab where you enabled it as you move between pages that share the same origin (protocol, host, and port). Navigating to a different origin, closing the tab, or turning the switch off clears that tab’s activation. Turning it on in one tab does not enable other tabs.
 
 ## Data sent to services
 
@@ -18,12 +18,15 @@ Selected text can be arbitrary text. Only select game names while this feature i
 
 ## Storage and retention
 
+Starting in version 1.0.7, the extension keeps the enabled tab’s browser-assigned ID and page origin in Chrome’s session memory so the switch stays on when the extension worker goes idle. The activation record does not contain the page path, query string, or selected title. It stays on the device, is not synced, and is cleared when Chrome restarts or the extension is disabled, reloaded, or updated.
+
 There is no developer-operated backend, telemetry, advertising, analytics, or data sale. No account is required. The developer does not receive search requests. Recent results are temporarily cached in extension memory: up to 30 game lookups, normally for five minutes; controller data can remain cached for up to 24 hours. The browser can discard that memory when the extension service worker stops. There is no persistent search history or cloud sync.
 
 ## Permissions
 
 - activeTab: temporarily access the current webpage after you click the toolbar button.
 - scripting: insert the isolated game information card and selection listener into that page.
+- storage (from 1.0.7): remember which tab is enabled and its origin in Chrome’s session memory.
 - Steam store/API and PCGamingWiki host access: retrieve the game information you request.
 - Wikidata host access (from 1.0.2): resolve selected game aliases to a unique Steam App ID. No Google host permission is requested; the optional search opens a normal link.
 
