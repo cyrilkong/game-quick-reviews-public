@@ -4,7 +4,7 @@
 
 Quick, same-page Steam game scores and helpful player reviews.
 
-Enable the toolbar switch and select a full game title. Read developer, release date, genre, scores, controller support, and one positive and one negative review without leaving the page. Chinese reviews are preferred, with English fallback. Reviews scroll independently. Click the game title to open Steam.
+Enable the toolbar switch and select a full game title. Read developer, release date, genre, scores, controller support, and one positive and one negative review without leaving the page. Use the language switch to choose Chinese or English reviews. Reviews scroll independently. Click the game title to open Steam.
 
 ![Same-page game information card](screenshot-1280x800.jpg)
 
@@ -16,4 +16,4 @@ Support: cyril.kong@gmail.com
 
 [安装 / Install from Chrome Web Store](https://chromewebstore.google.com/detail/game-quick-reviews/joagjecjfobliepjcfiegbhdiipgbjpb)
 
-Version 1.0.0 is published. 当前已上线 1.0.0。
+See the Chrome Web Store listing for the current version. 最新版本以 Chrome 应用商店为准。
